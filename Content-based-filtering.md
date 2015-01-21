@@ -1,0 +1,13 @@
+**Content-based filtering** methods are based on a description of the item and a profile of the user’s preference. In a content-based recommender system, keywords are used to describe the items; besides, a user profile is built to indicate the type of item this user likes. In other words, these algorithms try to recommend items that are similar to those that a user liked in the past (or is examining in the present). In particular, various candidate items are compared with items previously rated by the user and the best-matching items are recommended. This approach has its roots in information retrieval and information filtering research.
+
+To abstract the features of the items in the system, an item presentation algorithm is applied. A widely used algorithm is the **TF-IDF**([at wikipedia](http://en.wikipedia.org/wiki/Tf%E2%80%93idf)) representation (also called vector space representation).
+
+To create user profile, the system mostly focuses on two types of information  
+1. A model of the user's preference.  
+2. A history of the user's interaction with the recommender system.
+
+Basically, these methods use an item profile (i.e. a set of discrete attributes and features) characterizing the item within the system. The system creates a content-based profile of users based on a weighted vector of item features. The weights denote the importance of each feature to the user and can be computed from individually rated content vectors using a variety of techniques. Simple approaches use the average values of the rated item vector while other sophisticated methods use machine learning techniques such as Bayesian Classifiers, cluster analysis, decision trees, and artificial neural networks in order to estimate the probability that the user is going to like the item.
+
+Direct feedback from a user, usually in the form of a like or dislike button, can be used to assign higher or lower weights on the importance of certain attributes.
+
+A key issue with content-based filtering is whether the system is able to learn user preferences from user's actions regarding one content source and use them across other content types. When the system is limited to recommending content of the same type as the user is already using, the value from the recommendation system is significantly less than when other content types from other services can be recommended. For example, recommending news articles based on browsing of news is useful, but it's much more useful when music, videos, products, discussions etc. from different services can be recommended based on news browsing.
