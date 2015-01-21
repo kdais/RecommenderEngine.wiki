@@ -9,7 +9,7 @@ Recommender systems are a useful alternative to search algorithms since they hel
 Recommender system is an active research area in the data mining and machine learning areas. Some conferences such as RecSys, SIGIR, KDD have it as a topic.
 
 **Recommender systems types**
-*    Non-personalized reсommenders[link]
+*    [Non-personalized reсommenders](../Non-personalized-recommenders)
 *    Content-based recommenders
 *    User-user collaborative filtering
 *    Item-item collaborative filtering
