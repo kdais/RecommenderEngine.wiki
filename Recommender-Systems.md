@@ -10,7 +10,7 @@ Recommender system is an active research area in the data mining and machine lea
 
 **Recommender systems types**
 *    [Non-personalized reсommenders](../Non-personalized-recommenders)
-*    Content-based recommenders
+*    [Content-based recommenders](../Content-based-filtering)
 *    User-user collaborative filtering
 *    Item-item collaborative filtering
 
